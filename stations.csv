@@ -1,0 +1,9 @@
+station_id,name,lat,lon,elevation_m,installed,logger_interval_min
+S01,Saddle Ridge Hut,39.8946,-105.5649,2913,2023-06-10,10
+S02,North Mesa School,40.0352,-105.2308,1623,2022-09-01,10
+S03,Valley Library,40.1757,-105.1472,1523,2022-09-01,10
+S04,Foothills Community Garden,39.754,-105.146,1763,2023-04-15,10
+S05,Eastside Rec Centre,39.57,-104.8957,1644,2024-02-20,10
+S06,South Hills Fire Station,39.4025,-104.9171,1891,2023-08-05,10
+S07,Riverbend Farm,40.5975,-105.0212,1525,2022-11-12,10
+S08,Plains Grange Hall,40.3866,-104.7042,1437,2024-05-30,10
